@@ -46,6 +46,33 @@ Use the app's own **Full Student Report â†’ PDF** on real data to produce p
 ---
 
 
+## Screenshots
+
+Real **dashboard screenshots** (no student data). Click to enlarge. *(Images are for viewing; sample data only.)*
+
+| Preview | Window |
+|---|---|
+| ![assessment histry](screenshots/assessment%20histry.png) | assessment histry |
+| ![assessment](screenshots/assessment.png) | assessment |
+| ![attedence managment](screenshots/attedence%20managment.png) | attedence managment |
+| ![ClassIQ AI Dashboard Analytics](screenshots/ClassIQ%20AI%20Dashboard%20Analytics.png) | ClassIQ AI Dashboard Analytics |
+| ![exam 1](screenshots/exam_combined_1.png) | exam 1 |
+| ![fee 1](screenshots/fee_combined_1.png) | fee 1 |
+| ![fee 2](screenshots/fee_combined_2.png) | fee 2 |
+| ![fee 3](screenshots/fee_combined_3.png) | fee 3 |
+| ![fee 4](screenshots/fee_combined_4.png) | fee 4 |
+| ![marksheet app](screenshots/marksheet_app_combined.png) | marksheet app |
+| ![marksheet full page](screenshots/marksheet_full_page.png) | marksheet full page |
+| ![report management](screenshots/report%20management.png) | report management |
+| ![student managment 360 3](screenshots/student%20managment%20360%203.png) | student managment 360 3 |
+| ![student managment 360 4](screenshots/student%20managment%20360%204.png) | student managment 360 4 |
+| ![student managment 360 2](screenshots/student%20managment%20360_2.png) | student managment 360 2 |
+| ![student managment 3601](screenshots/student%20managment%203601.png) | student managment 3601 |
+| ![student managment](screenshots/student%20managment.png) | student managment |
+| ![teacher 1](screenshots/teacher_combined_1.png) | teacher 1 |
+| ![teacher 2](screenshots/teacher_combined_2.png) | teacher 2 |
+| ![teacher 3](screenshots/teacher_combined_3.png) | teacher 3 |
+
 ## Dashboard windows
 
 A professional preview card for **every ClassIQ dashboard window** is in **[docs/SCREENSHOTS.md](docs/SCREENSHOTS.md)** (`docs/modules/*.svg`). No real student data in previews; capture your own screenshots on **sample** data only.
