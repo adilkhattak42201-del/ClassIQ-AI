@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.venv/
+.venv/
+.venv_ocr_test/
+*.egg-info/
+
+# ClassIQ local data (never commit real student data, faces, credentials, backups)
+data/
+!data/.gitkeep
+exports/*.pdf
+logs/
+backups/
+*.bak
+*.bak_*
+*.db
+*.sqlite
+*.sqlite3
+!sample_data/classiq_sample_fees.db
+!sample_data/SMARTCLASS_AI_SAMPLE.xlsx
+
+# Secrets
+.env
+*.key
+*.pem
+secrets.*
+classiq_auth.db
+
+# OS
+.DS_Store
+Thumbs.db
