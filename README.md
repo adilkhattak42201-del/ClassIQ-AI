@@ -127,7 +127,7 @@ python -m venv .venv
 pip install -r requirements.txt
 
 # 3. run
-python project.py
+python -m app.ui.dashboard
 ```
 
 - **Sample run:** point the app at `sample_data/SMARTCLASS_AI_SAMPLE.xlsx` and `sample_data/classiq_sample_fees.db`.
