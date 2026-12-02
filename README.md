@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="ClassIQ AI — institution management system with AI" />
+  <img src="banner.svg" width="100%" alt="ClassIQ AI â€” institution management system with AI" />
 </p>
 
 # ClassIQ AI
@@ -14,14 +14,14 @@
 
 ClassIQ helps schools, clinics, and academies run day-to-day operations from one app:
 
-- **Students** — roster, profiles, promotion, activation/deactivation (nothing is hard-deleted)
-- **Attendance** — manual + camera/face attendance
-- **Assessments** — tests, exams, marks, subject-wise records, assignment tracking
-- **Fees** — structures, per-student records, payments, due dates, receipts/reminders
-- **Teachers** — records + role-based access; teacher records are deactivated, not hard-deleted
-- **Reports** — **full student report (PDF)** with personal details, attendance, academic results, calendar, fee summary, and assessment catalogue; professional layout, no placeholders
-- **AI** — insights, assistant, and face-recognition attendance
-- **Backups** — automatic, timestamped backups before changes
+- **Students** â€” roster, profiles, promotion, activation/deactivation (nothing is hard-deleted)
+- **Attendance** â€” manual + camera/face attendance
+- **Assessments** â€” tests, exams, marks, subject-wise records, assignment tracking
+- **Fees** â€” structures, per-student records, payments, due dates, receipts/reminders
+- **Teachers** â€” records + role-based access; teacher records are deactivated, not hard-deleted
+- **Reports** â€” **full student report (PDF)** with personal details, attendance, academic results, calendar, fee summary, and assessment catalogue; professional layout, no placeholders
+- **AI** â€” insights, assistant, and face-recognition attendance
+- **Backups** â€” automatic, timestamped backups before changes
 
 ---
 
@@ -29,9 +29,9 @@ ClassIQ helps schools, clinics, and academies run day-to-day operations from one
 
 A clean **sample** dataset is included (not real people):
 
-- `sample_data/SMARTCLASS_AI_SAMPLE.xlsx` — sample roster in `01_Students` sheet (schema-compatible). Sample students: **Adil Khan**, Aleena Khan, Usman Ali, Ayesha Fatima, Zainab Noor. **Sample, not real.**
-- `sample_data/classiq_sample_fees.db` — sample SQLite fee database (tuition + payments).
-- `exports/samples/*.pdf` — **generated professional sample PDFs** (one per sample student):
+- `sample_data/SMARTCLASS_AI_SAMPLE.xlsx` â€” sample roster in `01_Students` sheet (schema-compatible). Sample students: **Adil Khan**, Aleena Khan, Usman Ali, Ayesha Fatima, Zainab Noor. **Sample, not real.**
+- `sample_data/classiq_sample_fees.db` â€” sample SQLite fee database (tuition + payments).
+- `exports/samples/*.pdf` â€” **generated professional sample PDFs** (one per sample student):
 
 | PDF | Sample student |
 |---|---|
@@ -41,9 +41,14 @@ A clean **sample** dataset is included (not real people):
 | `ClassIQ_Sample_Report_S04.pdf` | Ayesha Fatima (S04) |
 | `ClassIQ_Sample_Report_S05.pdf` | Zainab Noor (S05) |
 
-Use the app's own **Full Student Report → PDF** on real data to produce production reports; these samples only demonstrate the layout.
+Use the app's own **Full Student Report â†’ PDF** on real data to produce production reports; these samples only demonstrate the layout.
 
 ---
+
+
+## Dashboard windows
+
+A professional preview card for **every ClassIQ dashboard window** is in **[docs/SCREENSHOTS.md](docs/SCREENSHOTS.md)** (`docs/modules/*.svg`). No real student data in previews; capture your own screenshots on **sample** data only.
 
 ## Tech stack
 
@@ -64,19 +69,19 @@ Use the app's own **Full Student Report → PDF** on real data to produce produc
 
 ```text
 classiq-ai/
-├── banner.svg
-├── README.md
-├── LICENSE
-├── .gitignore
-├── project.py                  # entry point
-├── requirements.txt
-├── app/
-│   ├── ui/                     # Tkinter screens (dashboard, student, teacher, fee, reports…)
-│   ├── security/               # auth, backups, fees, teacher access
-│   ├── analytics/              # academic analytics
-│   └── students/
-├── sample_data/                # SAMPLE workbook + SAMPLE fee db (not real data)
-└── exports/samples/            # generated sample PDFs
+â”œâ”€â”€ banner.svg
+â”œâ”€â”€ README.md
+â”œâ”€â”€ LICENSE
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ project.py                  # entry point
+â”œâ”€â”€ requirements.txt
+â”œâ”€â”€ app/
+â”‚   â”œâ”€â”€ ui/                     # Tkinter screens (dashboard, student, teacher, fee, reportsâ€¦)
+â”‚   â”œâ”€â”€ security/               # auth, backups, fees, teacher access
+â”‚   â”œâ”€â”€ analytics/              # academic analytics
+â”‚   â””â”€â”€ students/
+â”œâ”€â”€ sample_data/                # SAMPLE workbook + SAMPLE fee db (not real data)
+â””â”€â”€ exports/samples/            # generated sample PDFs
 ```
 
 > Backups, virtual environments, `__pycache__`, real `data/`, `logs/`, face images, credentials, and large local binary artifacts are intentionally **not** included. See `.gitignore`.
@@ -117,9 +122,9 @@ python project.py
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT â€” see [LICENSE](LICENSE).
 
 ## Author
 
-**Muhammad Adil** — AI & Data Science, Karachi
-[GitHub](https://github.com/adilkhattak42201-del) · [LinkedIn](https://www.linkedin.com/in/muhammad-adil-744b2a35a/)
+**Muhammad Adil** â€” AI & Data Science, Karachi
+[GitHub](https://github.com/adilkhattak42201-del) Â· [LinkedIn](https://www.linkedin.com/in/muhammad-adil-744b2a35a/)
